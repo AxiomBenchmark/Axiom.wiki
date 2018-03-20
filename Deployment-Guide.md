@@ -23,7 +23,7 @@ Axiom requires a bit of information before it can run. It will certainly need ac
 
 Many server applications use environment variables to define secrets and local settings, Axiom included. These can usually be defined when setting up a Platform as a Service or in the operating system itself. If this will be a headless instance for a production environment, this is probably the way to go. If additional details are needed, search online for "node define environment variable."
 
-Alternatively, for developers or some other reason, we can also specify their environment variables in a .env file placed at Axiom's root directory, in the format of VARIABLE=VALUE on each line.
+Alternatively, for developers or some other reason, we can also specify their environment variables in a .env file placed at Axiom's root directory, in the format of `VARIABLE=VALUE` on each line.
 
 
 ## Database Credentials 
@@ -54,16 +54,16 @@ PORT=<Port Number>
 
 ## Miscellaneous
 
-Two other variables are required. USERAGENT_APIKEY is an API key for a service that helps to interpret User Agent strings to determine the hardware, browser, and OS of the connected client - this API may be removed if used in a controlled test device environment and could be replaces with sole use of the Custom User Agent feature explained in its own guide:
-
+Two other variables are required. `USERAGENT_APIKEY` is an API key for a service that helps to interpret User Agent strings to determine the hardware, browser, and OS of the connected client - this API may be removed if used in a controlled test device environment and could be replaces with sole use of the Custom User Agent feature explained in its own guide:
+```
 USERAGENT_APIKEY = <API Key>
-
+```
 You can get an API key here: [http://useragentapi.com/](http://useragentapi.com/)
 
 The timezone must also be specified so that scheduled reporting jobs can run when they are supposed to. Use this list to determine the time zone: [https://en.wikipedia.org/wiki/List_of_tz_database_time_zones](https://en.wikipedia.org/wiki/List_of_tz_database_time_zones)
-
+```
 TIMEZONE = America/Los_Angeles
-
+```
 
 # Setup Process
 
@@ -102,7 +102,7 @@ For deployment, the build process is handled by running `npm run build.`
 
 # Starting Axiom `(npm start)`
 
-Finally, if the install and build steps are completed successfully, Axiom can be started by running `npm start`. This will run the app.js file, the main file in the application. The console will log various messages like HTTP requests and some test debug information.
+Finally, if the install and build steps are completed successfully, Axiom can be started by running `npm start`. This will run the [app.js](https://github.com/AxiomBenchmark/Axiom/app.js) file, the main file in the application. The console will log various messages like HTTP requests and some test debug information.
 
 
 # Other Operations
@@ -110,7 +110,7 @@ Finally, if the install and build steps are completed successfully, Axiom can be
 
 ## Cleaning Test Applications
 
-If a clean testapp_bin folder is desired, either to debug an issue or remove obsolete files, one can run npm run clean to clean out the folder.
+If a clean `testapp_bin` folder is desired, either to debug an issue or remove obsolete files, one can run `npm run clean` to clean out the folder.
 
 
 ## Development Build/Start
