@@ -35,8 +35,7 @@ The report object is separated into two objects, statistics and the benchmark re
 ## Standard Deviation and Percentile
 
 The radar graph displays the z-score of benchmark's test results following a normal distribution. The z-score is the number of standard deviations from the mean for a given data point. Given the standard deviation and average for that test across all benchmarks in the database and the value of the test result, the z-score is calculated using the formula 
-
-![z-score]()
+<a href="https://www.codecogs.com/eqnedit.php?latex=z_i&space;=&space;\frac{x_i&space;-&space;\overline{x}}{s}" target="_blank"><img src="https://latex.codecogs.com/gif.latex?z_i&space;=&space;\frac{x_i&space;-&space;\overline{x}}{s}" title="z_i = \frac{x_i - \overline{x}}{s}" /></a>
 . This is used as the value for the radar graph for each test result label.
 
 The polar graph displays the percentile for the benchmark's results as a whole. The percentile graph indicates how well the device performs in comparison to all other devices tested. This is calculated with a database query and attached as an attribute of the benchmark before it is passed to the reporting page.
