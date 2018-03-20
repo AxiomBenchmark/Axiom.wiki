@@ -9,7 +9,7 @@ This project was designed around a PostgreSQL database using the node-postgres p
 
 Axiom's database is a straight hierarchical schema. Benchmarks contain frameworks, frameworks contain tests, and tests contain results - this hierarchy is followed in the table structure outlined below.
 
-![alt_text](images/Database-Guide0.png "image_tooltip")
+![Database Schema](https://github.com/AxiomBenchmark/Axiom/blob/master/img/DatabaseSchema.png)
 
 
 At the end of this guide, SQL statements are provided that will recreate the schema.
@@ -20,7 +20,7 @@ At the end of this guide, SQL statements are provided that will recreate the sch
 This table tracks benchmark jobs that have been requested by clients. A benchmark is considered an individual test request, representing 1 or more frameworks that were tested.
 
 
-![alt_text](images/Database-Guide1.png "image_tooltip")
+![Benchmarks Table](images/Database-Guide1.png "image_tooltip")
 
 
 **benchmarkid** is the human-friendly way of identifying a benchmark. It can be used to recall the result later using the home page of Axiom.
@@ -37,7 +37,7 @@ This table tracks benchmark jobs that have been requested by clients. A benchmar
 This table contains each framework that was tested in the associated benchmark.
 
 
-![alt_text](images/Database-Guide2.png "image_tooltip")
+![Frameworks table](images/Database-Guide2.png "image_tooltip")
 
 
 **benchmarkid** references the benchmark that the benchmark was executed in.
@@ -53,7 +53,7 @@ This table contains each framework that was tested in the associated benchmark.
 
 This table contains each test that was tested in the associated framework.
 
-![alt_text](images/Database-Guide3.png "image_tooltip")
+![Benchmark Framework Tests](images/Database-Guide3.png "image_tooltip")
 
 
 **frameworkid** references the framework that ran the test.
@@ -68,7 +68,7 @@ This table contains each test that was tested in the associated framework.
 This table contains each result that was produced in the associated test.
 
 
-![alt_text](images/Database-Guide4.png "image_tooltip")
+![Test Results table](images/Database-Guide4.png "image_tooltip")
 
 
 **testid** references the test that created the result.
