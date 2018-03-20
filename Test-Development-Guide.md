@@ -73,7 +73,7 @@ This callback function allows the test applet to notify the benchmark agent of t
 
 In this scenario, testA was a lifecycle test for a Vue.js object, which was taking the delta in time for mounting, rendering, and destroying a vue object. These test result names (render, destroy, and mount) are displayed verbatim in reporting engine. 
 
-**Thus, the names for the performance metrics are declared within the test applet. **
+**Thus, the names for the performance metrics are declared within the test applet.**
 
 One may notice that these metrics don't give details regarding the JavaScript framework, version, framework ID, etc. This information is stored in TestProfile.json, and is provided to the benchmark server prior to the launching of the benchmark agent and the execution of the test applets. The following section details more on how to format TestProfiles.json in order to provide the test agent enough information orchestrate these tests.
 
