@@ -15,7 +15,7 @@ The **database** is a PostgreSQL instance that stores the test results for Axiom
 
 The **reporting agent** is the interface between the database and the reporting engine. It contains queries for fetching individual benchmark results along with more holistic statistical results. See the Database Guide for more information.
 
-Finally, the **reporting engine** is the user-friendly portal for accessing benchmark results. It combines the results from one or more reporting agent queries to build a report that is then shown to the user via the website. See the Reporting Guide for more information.
+Finally, the **reporting engine** is the user-friendly portal for accessing benchmark results. It combines the results from one or more reporting agent queries to build a report that is then shown to the user via the website. See the [Reporting Guide](https://github.com/AxiomBenchmark/Axiom/wiki/Benchmark--Reporting-and-Statistics-Guide) for more information.
 
 
 # Additional Features
