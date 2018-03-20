@@ -27,10 +27,7 @@ Reports are passed into the report.ejs file, which is a modified .html file capa
 
 The report object is separated into two objects, statistics and the benchmark results, and optionally a third if comparison is requested. A bar graph is used for displaying individual test's runtime speeds, a radar graph is used for displaying standard deviation, and a polar graph is used for displaying percentile. The data for these charts is populated parsed from the report object. For the bar graph, the test names are used as the x-axis labels and for the standard deviation chart, the test names are used as the labels.
 
-
-![1 benchmark chart]()
-
-
+![1 benchmark chart](https://github.com/AxiomBenchmark/Axiom/blob/master/img/1report.png)
 
 ## Standard Deviation and Percentile
 
@@ -47,7 +44,7 @@ The banner displays information and icons based off of the attributes of the ben
 
 
 
-![Banner Single Benchmark]()
+![Banner Single Benchmark](https://github.com/AxiomBenchmark/Axiom/blob/master/img/1reportbanner.png)
  
 
 
@@ -76,7 +73,7 @@ For example, in this benchmark, the apple logo will be displayed for the operati
 The benchmark score is the key to measuring a device's benchmark performance. It is the average of the percentiles for each tested framework. The score represents how well a certain device performs against all other devices ever tested.
 
 
-![Score]()
+![Score](https://github.com/AxiomBenchmark/Axiom/blob/master/img/1score.png)
 
 
 
@@ -113,10 +110,10 @@ Icons and scores for the second benchmark will also be displayed on the banner.
 Based on the number of frameworks run during the test, buttons along the sidebar will be generated per framework. If only one benchmark was reported then only one display benchmark button will be rendered. If two benchmarks are reported, then a second button will be rendered.
 
 
-![Navigation frameworks]()
+![Navigation frameworks](https://github.com/AxiomBenchmark/Axiom/blob/master/img/fwbuttons.png)
 
 
-![Navigation Benchmarks]()
+![Navigation Benchmarks](https://github.com/AxiomBenchmark/Axiom/blob/master/img/displaybuttons.png)
 
 
 ## Appendix
