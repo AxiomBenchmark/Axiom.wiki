@@ -28,7 +28,7 @@ Reports are passed into the report.ejs file, which is a modified .html file capa
 The report object is separated into two objects, statistics and the benchmark results, and optionally a third if comparison is requested. A bar graph is used for displaying individual test's runtime speeds, a radar graph is used for displaying standard deviation, and a polar graph is used for displaying percentile. The data for these charts is populated parsed from the report object. For the bar graph, the test names are used as the x-axis labels and for the standard deviation chart, the test names are used as the labels.
 
 
-![alt_text](images/Reporting-0.png "image_tooltip")
+![1 benchmark chart]()
 
 
 
@@ -36,7 +36,7 @@ The report object is separated into two objects, statistics and the benchmark re
 
 The radar graph displays the z-score of benchmark's test results following a normal distribution. The z-score is the number of standard deviations from the mean for a given data point. Given the standard deviation and average for that test across all benchmarks in the database and the value of the test result, the z-score is calculated using the formula 
 
-![alt_text](images/Reporting-1.png "image_tooltip")
+![z-score]()
 . This is used as the value for the radar graph for each test result label.
 
 The polar graph displays the percentile for the benchmark's results as a whole. The percentile graph indicates how well the device performs in comparison to all other devices tested. This is calculated with a database query and attached as an attribute of the benchmark before it is passed to the reporting page.
@@ -48,7 +48,7 @@ The banner displays information and icons based off of the attributes of the ben
 
 
 
-![Banner](images/Reporting-2.png "image_tooltip")
+![Banner Single Benchmark]()
  
 
 
@@ -77,7 +77,7 @@ For example, in this benchmark, the apple logo will be displayed for the operati
 The benchmark score is the key to measuring a device's benchmark performance. It is the average of the percentiles for each tested framework. The score represents how well a certain device performs against all other devices ever tested.
 
 
-![alt_text](images/Reporting-3.png "image_tooltip")
+![Score]()
 
 
 
@@ -100,14 +100,13 @@ If the user requested a second benchmark for comparison, then another benchmark 
 
 For the bar graph, if the user requested a second benchmark for comparison, then the average will be replaced with the second benchmark's results. For the standard deviation and percentile charts, the second benchmark's computed values will be overlayed.
 
-![alt_text](images/Reporting-4.png "image_tooltip")
+![2 benchmarks reporting](https://github.com/AxiomBenchmark/Axiom/blob/master/img/2benchmarkresults.png)
 
 
 Icons and scores for the second benchmark will also be displayed on the banner.
 
 
-![alt_text](images/Reporting-5.png "image_tooltip")
-
+![2 Benchmarks banner](https://github.com/AxiomBenchmark/Axiom/blob/master/img/banner2benchmarks.png)
 
 
 ## Navigation
@@ -115,10 +114,10 @@ Icons and scores for the second benchmark will also be displayed on the banner.
 Based on the number of frameworks run during the test, buttons along the sidebar will be generated per framework. If only one benchmark was reported then only one display benchmark button will be rendered. If two benchmarks are reported, then a second button will be rendered.
 
 
-![image6](images/Reporting-6.png "image_tooltip")
+![Navigation frameworks]()
 
 
-![image7](images/Reporting-7.png "image_tooltip")
+![Navigation Benchmarks]()
 
 
 ## Appendix
