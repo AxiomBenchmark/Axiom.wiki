@@ -127,4 +127,4 @@ The [database_access/ResultDbAgent.js](https://github.com/AxiomBenchmark/Axiom/b
 
 ## Reporting Agent
 
-The [database_access/ReportingDbAgent.js](https://github.com/AxiomBenchmark/Axiom/blob/master/data_access/ReportingDbAgent.js) file is the interface between the reporting engine and the database. It is used by the routes/report.js route to accept and process queries. Upon inspection, one will see several common queries to pull individual benchmarks, as well as statistical queries on all results.
+The [database_access/ReportingDbAgent.js](https://github.com/AxiomBenchmark/Axiom/blob/master/data_access/ReportingDbAgent.js) file is the interface between the reporting engine and the database. It is used by the [routes/report.js](https://github.com/AxiomBenchmark/Axiom/blob/master/routes/report.js) route to accept and process queries. Upon inspection, one will see several common queries to pull individual benchmarks, as well as statistical queries on all results.
