@@ -20,7 +20,7 @@ At the end of this guide, SQL statements are provided that will recreate the sch
 This table tracks benchmark jobs that have been requested by clients. A benchmark is considered an individual test request, representing 1 or more frameworks that were tested.
 
 
-![Benchmarks Table](images/Database-Guide1.png "image_tooltip")
+![Benchmarks Table](https://github.com/AxiomBenchmark/Axiom/blob/master/img/benchmarks.png)
 
 
 **benchmarkid** is the human-friendly way of identifying a benchmark. It can be used to recall the result later using the home page of Axiom.
@@ -37,7 +37,7 @@ This table tracks benchmark jobs that have been requested by clients. A benchmar
 This table contains each framework that was tested in the associated benchmark.
 
 
-![Frameworks table](images/Database-Guide2.png "image_tooltip")
+![Benchmarks Frameworks table](https://github.com/AxiomBenchmark/Axiom/blob/master/img/benchmarkframeworks.png)
 
 
 **benchmarkid** references the benchmark that the benchmark was executed in.
@@ -53,7 +53,7 @@ This table contains each framework that was tested in the associated benchmark.
 
 This table contains each test that was tested in the associated framework.
 
-![Benchmark Framework Tests](images/Database-Guide3.png "image_tooltip")
+![Benchmark Framework Tests](https://github.com/AxiomBenchmark/Axiom/blob/master/img/benchmarkframeworktests.png)
 
 
 **frameworkid** references the framework that ran the test.
@@ -68,7 +68,7 @@ This table contains each test that was tested in the associated framework.
 This table contains each result that was produced in the associated test.
 
 
-![Test Results table](images/Database-Guide4.png "image_tooltip")
+![Test Results table](https://github.com/AxiomBenchmark/Axiom/blob/master/img/benchmarkframeworktestresults.png)
 
 
 **testid** references the test that created the result.
