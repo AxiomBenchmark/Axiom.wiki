@@ -6,7 +6,7 @@
 
 
 
-![Test Execution Diagram](images/Test-Development0.jpg "image_tooltip")
+![Test Execution Diagram](https://github.com/AxiomBenchmark/Axiom/blob/master/img/Test%20Development%20Diagram.jpg)
 
 
 
@@ -44,7 +44,7 @@ window.UUT.vm = vm();
 ```
 
 
-In this example, testA, testB, and testC are the three test functions mounted to `window.UUT`, and the vm() function call creates a Vue object with a global view. This step is crucial to allow communication between the client and the applet. After each benchmark is run by the agent, the `UUT `object is reloaded with the test function names for the next requested framework test.
+In this example, testA, testB, and testC are the three test functions mounted to `window.UUT`, and the `vm()` function call creates a Vue object with a global view. This step is crucial to allow communication between the client and the applet. After each benchmark is run by the agent, the `UUT `object is reloaded with the test function names for the next requested framework test.
 
 
 ### Callback Results
@@ -133,7 +133,7 @@ Each JSON object for an applet provides the general information regarding the fr
 Each JSON sub-object provides the name of the test, the function name (**which should identically match the test function names within the test applet**), and the descriptions of each performance metric. The keys serve multiple different purposes. The `function` key tells the benchmark agent which test to run, whereas the `name` key is displayed for the reporting engine. The `description` key can summarize the test's functionality, purpose, performance metric, etc.; the developer chooses how to use it, as it mainly serves as a future reference for the developer and has no functional effect on the benchmark.
 
 
-## Build Process (/package.json scripts)
+## Build Process ([/package.json](https://github.com/AxiomBenchmark/Axiom/blob/master/package.json) scripts)
 
 Once the test application is built, it needs to be added to Axiom's build process. This step will transpile the project into a format that is usable by the client, usually through **Webpack, Babel, or a similar tool.** For all test apps, these build scripts are defined as standard node scripts in the package.json file, similar to most Node applications. The main requirement is that the build destination is the [public/testapp_bin](https://github.com/AxiomBenchmark/Axiom/tree/master/public/testapp_bin) folder (subfolders allowed) so it is accessible from connecting clients.
 
