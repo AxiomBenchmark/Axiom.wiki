@@ -6,7 +6,7 @@
 
 
 
-![alt_text](images/Test-Development0.jpg "image_tooltip")
+![Test Execution Diagram](images/Test-Development0.jpg "image_tooltip")
 
 
 
@@ -15,17 +15,17 @@
 
 # Axiom Tests Execution
 
-The Axiom test application suite runs local JavaScript applets which are sent back to the benchmark server for reporting. Initially, the benchmark server is provided information on the current test application (framework, version, script file, html file, test function names, and test descriptions) through **TestProfiles.json**. The benchmark then deploys a User Test Agent, which runs each test for each framework detailed in TestProfiles.json. Within each test applet, specific tests are orchestrated, such as lifecycle tests, CSS animation tests, child object render tests, etc. and the test result metrics are stored in a JSON-formatted object. Each test function within the test applet is mounted to a global "`UUT`" object to which the User Test Agent has access. After each test is finished running, the benchmark client send the JSON-formatted results in a callback to the benchmark server which are in turn processed by the reporting engine and displayed back to the user. On the reporting engine, the user can view their benchmark results and statistically compare them to long-run averages as well as other benchmark runs. For more information regarding client/server communication and application execution, see the Execution Guide. To learn more about the reporting engine and the statistical analyses, see the Reporting Guide.
+The Axiom test application suite runs local JavaScript applets which are sent back to the benchmark server for reporting. Initially, the benchmark server is provided information on the current test application (framework, version, script file, html file, test function names, and test descriptions) through [TestProfiles.json](https://github.com/AxiomBenchmark/Axiom/blob/master/TestProfiles.json). The benchmark then deploys a User Test Agent, which runs each test for each framework detailed in [TestProfiles.json](https://github.com/AxiomBenchmark/Axiom/blob/master/TestProfiles.json). Within each test applet, specific tests are orchestrated, such as lifecycle tests, CSS animation tests, child object render tests, etc. and the test result metrics are stored in a JSON-formatted object. Each test function within the test applet is mounted to a global "`UUT`" object to which the User Test Agent has access. After each test is finished running, the benchmark client send the JSON-formatted results in a callback to the benchmark server which are in turn processed by the reporting engine and displayed back to the user. On the reporting engine, the user can view their benchmark results and statistically compare them to long-run averages as well as other benchmark runs. For more information regarding client/server communication and application execution, see the [Execution Guide](https://github.com/AxiomBenchmark/Axiom/wiki/Execution-Guide). To learn more about the reporting engine and the statistical analyses, see the [Reporting Guide](https://github.com/AxiomBenchmark/Axiom/wiki/Benchmark-Reporting-and-Statistics-Guide).
 
 
 # Writing a Test App
 
-The Axiom test applets stored in the **public/testapps** folder perform basic life-cycle tests, with React running some CSS animation timing tests as well. As stated previously, each function mounted to the global UUT object runs an individual test. However, this type of test development is not the end-all test format. The only guideline is that the test result metrics are passed in a callback to the server in the form of a JSON object. Therefore, if a developer wishes to only run one test function that performs multiple tasks, this is possible with Axiom.
+The Axiom test applets stored in the [testapps](https://github.com/AxiomBenchmark/Axiom/tree/master/testapps) folder perform basic life-cycle tests, with React running some CSS animation timing tests as well. As stated previously, each function mounted to the global UUT object runs an individual test. However, this type of test development is not the end-all test format. The only guideline is that the test result metrics are passed in a callback to the server in the form of a JSON object. Therefore, if a developer wishes to only run one test function that performs multiple tasks, this is possible with Axiom.
 
 
 ### Test Development
 
-First, build the test applet in Axiom and store it in the **public/testapps** folder. This application should be designed and developed to generate performance metric, whether that be for a single-run score or a long-run average. Create an instance framework-specific object, and provide said object with the necessary "test hook" functions required for the intended test. For example, if one were to create a life-cycle test for Vue, a Vue object's built-in render functions provide opportunities to take time stamps. A `performance.now() `call could be placed in the `created()` function, and another `performance.now()` call could be placed in the `mounted()` function in order to test the speed at which a Vue component is mounted to the web page. The user could further extend the life-cycle test by adding time stamps for functions like `updated()` and `destroyed()`. The user can take advantage of these life-cycle hooks, or time any other functionality to their application. Axiom is designed to be as platform and framework agnostic as possible, so virtually any test metric passed to the callback function in the form of a JSON object is valid and parseable by the reporting engine.
+First, build the test applet in Axiom and store it in the [testapps](https://github.com/AxiomBenchmark/Axiom/tree/master/testapps) folder. This application should be designed and developed to generate performance metric, whether that be for a single-run score or a long-run average. Create an instance framework-specific object, and provide said object with the necessary **test hook** functions required for the intended test. For example, if one were to create a life-cycle test for Vue, a Vue object's built-in render functions provide opportunities to take time stamps. A `performance.now() `call could be placed in the `created()` function, and another `performance.now()` call could be placed in the `mounted()` function in order to test the speed at which a Vue component is mounted to the web page. The user could further extend the life-cycle test by adding time stamps for functions like `updated()` and `destroyed()`. The user can take advantage of these life-cycle hooks, or time any other functionality to their application. Axiom is designed to be as platform and framework agnostic as possible, so virtually any test metric passed to the callback function in the form of a JSON object is valid and parseable by the reporting engine.
 
 	
 
@@ -81,9 +81,9 @@ One may notice that these metrics don't give details regarding the JavaScript fr
 # Adding the app to Axiom
 
 
-## Test Profiles (/TestProfiles.json)
+## Test Profiles ([TestProfiles.json](https://github.com/AxiomBenchmark/Axiom/blob/master/TestProfiles.json))
 
-	**TestProfiles.json**, as previously mentioned, holds all the information required for both the benchmark agent, the benchmark client, and the reporting engine. In this JSON file, the user sets the framework, framework ID, framework version, test function names, test descriptions, and performance metric descriptions displayed in the reporting engine. Here is an example of **TestProfiles.json** object for the Vue test applet: 
+	[TestProfiles.json](https://github.com/AxiomBenchmark/Axiom/blob/master/TestProfiles.json), as previously mentioned, holds all the information required for both the benchmark agent, the benchmark client, and the reporting engine. In this JSON file, the user sets the framework, framework ID, framework version, test function names, test descriptions, and performance metric descriptions displayed in the reporting engine. Here is an example of [TestProfiles.json](https://github.com/AxiomBenchmark/Axiom/blob/master/TestProfiles.json) object for the Vue test applet: 
 
 
 ```
@@ -128,14 +128,14 @@ One may notice that these metrics don't give details regarding the JavaScript fr
 ```
 
 
-Each JSON object for an applet provides the general information regarding the framework type and version. The "id" key provides the reporting engine with information regarding the currently run benchmark(s). The "testapp_script" and "testapp_html" keys load the framework script and html for the specific applet to execute. The "tests" key details each test function mounted to `UUT `in a JSON object array. 
+Each JSON object for an applet provides the general information regarding the framework type and version. The `id` key provides the reporting engine with information regarding the currently run benchmark(s). The `testapp_script` and `testapp_html` keys load the framework script and html for the specific applet to execute. The `tests` key details each test function mounted to `UUT` in a JSON object array. 
 
-Each JSON sub-object provides the name of the test, the function name (**which should identically match the test function names within the test applet**), and the descriptions of each performance metric. The keys serve multiple different purposes. The "function" key tells the benchmark agent which test to run, whereas the "name" key is displayed for the reporting engine. The "description" key can summarize the test's functionality, purpose, performance metric, etc.; the developer chooses how to use it, as it mainly serves as a future reference for the developer and has no functional effect on the benchmark.
+Each JSON sub-object provides the name of the test, the function name (**which should identically match the test function names within the test applet**), and the descriptions of each performance metric. The keys serve multiple different purposes. The `function` key tells the benchmark agent which test to run, whereas the `name` key is displayed for the reporting engine. The `description` key can summarize the test's functionality, purpose, performance metric, etc.; the developer chooses how to use it, as it mainly serves as a future reference for the developer and has no functional effect on the benchmark.
 
 
 ## Build Process (/package.json scripts)
 
-Once the test application is built, it needs to be added to Axiom's build process. This step will transpile the project into a format that is usable by the client, usually through **Webpack, Babel, or a similar tool.** For all test apps, these build scripts are defined as standard node scripts in the package.json file, similar to most Node applications. The main requirement is that the build destination is the** public/testapp_bin **folder (subfolders allowed) so it is accessible from connecting clients.
+Once the test application is built, it needs to be added to Axiom's build process. This step will transpile the project into a format that is usable by the client, usually through **Webpack, Babel, or a similar tool.** For all test apps, these build scripts are defined as standard node scripts in the package.json file, similar to most Node applications. The main requirement is that the build destination is the [public/testapp_bin](https://github.com/AxiomBenchmark/Axiom/tree/master/public/testapp_bin) folder (subfolders allowed) so it is accessible from connecting clients.
 
 Consider these scripts defined in package.json that are relevant to the build process:
 
