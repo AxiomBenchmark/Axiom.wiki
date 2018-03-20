@@ -11,21 +11,21 @@ To run a benchmark on a particular device, visit the home page of a running Axio
 
 1.  Select the Run Benchmark button.
 
-![Benchmark button](images/Execution-Guide0.jpg "image_tooltip")
+![Benchmark button](https://github.com/AxiomBenchmark/Axiom/blob/master/img/runbenchmarkbutton.JPG)
 
 2.  Select the test applications to be executed. These options are populated by the TestProfiles.json configuration file, discussed in further detail in the Test Development guide. In this instance, we have two test applications, called React and Vue, that are available for testing. Select both of them, because we're adventurous. Click Submit.
 
-![Submit](images/Execution-Guide1.jpg "image_tooltip")
+![Select Frameworks](https://github.com/AxiomBenchmark/Axiom/blob/master/img/FrameworkSelection.JPG)
 
 
 3.  The next page can be a quick one - this is where the actual test execution process occurs. From a layman's perspective, nothing significant seems to occur - the navigation bar progresses as the tests execute, the screen may flash with some text or other elements, but many tests will be stressing the javascript engine with no UI changes. See the How It Works section below for more technical details.
 
 
-![hello vue!](images/Execution-Guide2.jpg "image_tooltip")
+![Hello Vue!](https://github.com/AxiomBenchmark/Axiom/blob/master/img/running.JPG)
 
 
 
-1.  Once the tests are finished executing, the client is taken to a page to see their results.
+4.  Once the tests are finished executing, the client is taken to a page to see their results.
 
 
 ## How It Works
